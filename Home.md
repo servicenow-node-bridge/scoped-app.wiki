@@ -2,7 +2,7 @@ Welcome to the scoped-app wiki!
 
 Since this is a repo for a scoped app in Servicenow, there is not really a possibility to contribute to the code outside of a Servicenow instance. So if you have any suggestions please create an issue and we will discuss there.
 
-So what is this all about?
+## So what is this all about?
 
 Well, this is a scoped app, which contains a base for our experiment. There are some functions which are used to send and execute a script inside a NodeJS VM outside of a Servicenow instance.
 
