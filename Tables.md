@@ -11,7 +11,7 @@ There are 3 fields: Name, Script and Native.
 
 The fields Name and Script are quite straightforward. You set a name, for you to be able to more easily find your scripts later on, Script will be the main script that you want to execute on the NodeJS instance. Lastly, the Native is a True/False field, this specifies if the current script is a Vanilla Javascript (Native=true) or a NodeJS style (Native=false) script. So if you will write something that would require NodeJS style functions, like `require` or maybe `import` then you would need to set the Native to false, for it to be run in the correct enviroment.
 
-See [sample](/sample) for basic sample scripts, so you get an idea how a script would look :).
+See [samples](Samples) for basic sample scripts, so you get an idea how a script would look :).
 
 ## Execution Log
 
