@@ -2,6 +2,8 @@
 
 I will now demonstrate two basic examples on how we could execute something in Vanilla Javascript or NodeJS style code.
 
+On the hosted instance, we use the [vm2](https://github.com/patriksimek/vm2) sandbox open source project, because we run untrusted code, it is not enough to just put the code into an `eval` and run it. 
+
 ## Native=true
 
 ```javascript
