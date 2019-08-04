@@ -1,5 +1,3 @@
-Welcome to the scoped-app wiki!
-
 Since this is a repo for a scoped app in Servicenow, there is not really a possibility to contribute to the code outside of a Servicenow instance. So if you have any suggestions please create an issue and we will discuss there.
 
 ## So what is this all about?
