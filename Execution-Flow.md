@@ -23,7 +23,7 @@ After initiating the execution of the script an Info Message appears telling you
 There should be a new entry ready, with your script referenced, also a copy with the currently executed script and then an empty "Result" field (if script not Native).
 
 ### States
-We distinguis 3 states for the time being:
+We distinguish 3 states for the time being:
 * Sending
 * Processing
 * Complete
