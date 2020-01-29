@@ -9,7 +9,7 @@ Let's assume we have a script that does some calculations, makes some requests t
 
 A possible postback script could look like this. Attention, this is purely for inspirational purposes. You are free to do it as you would like to.
 
-We will use the requests package here
+We will use the request package here
 
 ```javascript
 const request = require('request');
