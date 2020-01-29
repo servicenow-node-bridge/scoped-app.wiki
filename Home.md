@@ -14,7 +14,7 @@ Well, this solution will provide you a way to run NPM packages with ease.
 
 If you have something that you would like to run, you have to install it previously on the [node-exec](https://github.com/servicenow-node-bridge/node-exec) docker instance, with `yarn add [packagename]` and then you can use it further in your scripts that you write on the Servicenow side.
 
-Look no further to [Get Started](https://github.com/servicenow-node-bridge/scoped-app/wiki/Get-Started)
+If you want to give it a try, see the "Get started" article for more info on your right here.
 
 License: [See LICENSE](LICENSE)
 
