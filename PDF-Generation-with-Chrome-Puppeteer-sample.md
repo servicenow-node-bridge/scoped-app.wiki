@@ -79,4 +79,4 @@ const doPostBack = (logID, data) => {
 printPDF();
 ```
 
-For a full example and explanation, please visit the blog post [Blog post](https://richardszolar.com/2020/01/29/generate-a-pdf-from-html-servicenow/)
+For a full example and explanation, please visit the blog post [Blog post](https://richardszolar.com/2020/02/01/generate-a-pdf-from-html-servicenow/)
